@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\playwright-automationprocess\\employeetest2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|solutionrelative:playwright-automationprocess\\employeetest2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\playwright-automationprocess\\addemployeetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|solutionrelative:playwright-automationprocess\\addemployeetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\playwright-automationprocess\\employeetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|solutionrelative:playwright-automationprocess\\employeetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\playwright-automationprocess\\excelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|solutionrelative:playwright-automationprocess\\excelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\helper\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\helper\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eli\\.nuget\\packages\\epplus\\8.4.2\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\repository\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\repository\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\playwright-automationprocess\\playwright-automationprocess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|solutionrelative:playwright-automationprocess\\playwright-automationprocess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\playwright-automationprocess\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{705E29AC-E5DD-4596-8D03-99255AABA651}|Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj|solutionrelative:playwright-automationprocess\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eli\\.nuget\\packages\\epplus\\7.7.3\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\employee-information-web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\employee-information-web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|c:\\users\\eli\\source\\repos\\employee-information-web\\employee-information-web\\dbcontext\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E58C82F-97D9-44ED-9672-93BC836C8789}|Employee-Information-Web\\Employee-Information-Web.csproj|solutionrelative:employee-information-web\\dbcontext\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeTest2.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\EmployeeTest2.cs",
+              "RelativeDocumentMoniker": "Playwright-AutomationProcess\\EmployeeTest2.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\EmployeeTest2.cs",
+              "RelativeToolTip": "Playwright-AutomationProcess\\EmployeeTest2.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAAowFwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T01:11:22.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\Eli\\.nuget\\packages\\epplus\\8.4.2\\readme.txt",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\epplus\\8.4.2\\readme.txt",
+              "ToolTip": "C:\\Users\\Eli\\.nuget\\packages\\epplus\\8.4.2\\readme.txt",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\epplus\\8.4.2\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-28T06:37:36.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Employee-Information-Web\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:10:56.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Program.cs",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Program.cs",
+              "RelativeToolTip": "Employee-Information-Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:15:00.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Helper\\EmployeeRepo.cs",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\Helper\\EmployeeRepo.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Helper\\EmployeeRepo.cs",
+              "RelativeToolTip": "Employee-Information-Web\\Helper\\EmployeeRepo.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:26:46.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Employee-Information-Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T02:21:17.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExcelHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\ExcelHelper.cs",
+              "RelativeDocumentMoniker": "Playwright-AutomationProcess\\ExcelHelper.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\ExcelHelper.cs",
+              "RelativeToolTip": "Playwright-AutomationProcess\\ExcelHelper.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAA6wEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T15:08:36.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddEmployeeTest.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\AddEmployeeTest.cs",
+              "RelativeDocumentMoniker": "Playwright-AutomationProcess\\AddEmployeeTest.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\AddEmployeeTest.cs",
+              "RelativeToolTip": "Playwright-AutomationProcess\\AddEmployeeTest.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwCEAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T15:09:26.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Playwright-AutomationProcess.csproj",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj",
+              "RelativeDocumentMoniker": "Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj",
+              "RelativeToolTip": "Playwright-AutomationProcess\\Playwright-AutomationProcess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-28T15:08:06.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEmployeeRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Repository\\IEmployeeRepo.cs",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\Repository\\IEmployeeRepo.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Repository\\IEmployeeRepo.cs",
+              "RelativeToolTip": "Employee-Information-Web\\Repository\\IEmployeeRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:39:27.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee-Information-Web.csproj",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Employee-Information-Web.csproj",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\Employee-Information-Web.csproj",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Employee-Information-Web.csproj",
+              "RelativeToolTip": "Employee-Information-Web\\Employee-Information-Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-27T06:21:02.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Playwright-AutomationProcess\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\UnitTest1.cs",
+              "RelativeToolTip": "Playwright-AutomationProcess\\UnitTest1.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAgwCcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T06:31:19.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeTests.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\EmployeeTests.cs",
+              "RelativeDocumentMoniker": "Playwright-AutomationProcess\\EmployeeTests.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Playwright-AutomationProcess\\EmployeeTests.cs",
+              "RelativeToolTip": "Playwright-AutomationProcess\\EmployeeTests.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAQwAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:45:45.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\Eli\\.nuget\\packages\\epplus\\7.7.3\\readme.txt",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\epplus\\7.7.3\\readme.txt",
+              "ToolTip": "C:\\Users\\Eli\\.nuget\\packages\\epplus\\7.7.3\\readme.txt",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\epplus\\7.7.3\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-28T10:50:14.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\appsettings.json",
+              "RelativeToolTip": "Employee-Information-Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T06:59:09.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\Models\\Employee.cs",
+              "RelativeToolTip": "Employee-Information-Web\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T08:09:57.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeeDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\DbContext\\EmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "Employee-Information-Web\\DbContext\\EmployeeDbContext.cs",
+              "ToolTip": "C:\\Users\\Eli\\Source\\Repos\\Employee-Information-Web\\Employee-Information-Web\\DbContext\\EmployeeDbContext.cs",
+              "RelativeToolTip": "Employee-Information-Web\\DbContext\\EmployeeDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:10:48.391Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
